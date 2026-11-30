@@ -1,0 +1,35 @@
+# Xcode and compiler outputs
+/build/
+/build-device/
+/.build/
+/DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+*.app/
+*.ipa
+*.log
+
+# Local deliveries, design explorations and screenshots with photo content
+/delivery/
+/design/
+/docs/validation/
+/docs/local-development-history.md
+
+# Signing credentials and local secrets
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.cer
+*.key
+.env
+.env.*
+!.env.example
+
+# User-specific files and review data
+.DS_Store
+*.swp
+review-ledger.json
